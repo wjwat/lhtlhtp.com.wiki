@@ -51,6 +51,10 @@
     - AWS
     - Azure
     - digital ocean (C# w/ database)
+    - Layer0
+    - Vercel
+    - Sourcehut
+    - Cloudflare pages
   * Further topics like
     - DNS (What the F*** Is DNS?)
     - routing
