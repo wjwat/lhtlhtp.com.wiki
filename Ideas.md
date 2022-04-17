@@ -3,6 +3,7 @@
   * merge vs rebase merge
   * general git flow
   * trunk based development vs. other strategies
+  * gitlab, sourcehut
   * https://www.conventionalcommits.org/en/v1.0.0/
 - Setting Up A Personal Dev Environment
   * Bash vs. ZSH
